@@ -1,0 +1,56 @@
+{
+  "site": "purimangga",
+  "originalUrl": "https://puri-mangga.de/de-de/",
+  "originalDomain": "puri-mangga.de",
+  "siteType": "single-page",
+  "industry": "hotel-yoga",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Cormorant Garamond (closest distributable match to the Monotype Corsiva-style logo wordmark)",
+    "allowed": ["Cormorant Garamond"],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": ["#01454A", "#B1A064"],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 64,
+    "maxFooterVh": 0.28,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": ["#home"]
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "subtle",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#12 Organic Modernism",
+    "supporting": ["#46 Tactile / Textural"],
+    "layout": ["#62 Asymmetric Grid", "#66 One-Page Scrolling"],
+    "interaction": ["#71 Micro-interaction-Driven"]
+  },
+  "notes": [
+    "No inter-section gaps; compact internal spacing.",
+    "Original logo, photos and booking link only.",
+    "Hero slideshow has no play/pause controls or slide numbers.",
+    "Next Image Optimization is disabled; assets are resized and compressed locally."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "site": "purimangga",
+  "industry": "hotel-yoga",
+  "style": {
+    "primary": "#12 Organic Modernism",
+    "supporting": ["#46 Tactile / Textural"],
+    "layout": ["#62 Asymmetric Grid", "#66 One-Page Scrolling"],
+    "interaction": ["#71 Micro-interaction-Driven"]
+  },
+  "fonts": ["Cormorant Garamond"],
+  "palette": ["#01454A", "#B1A064", "#F5F3EC"],
+  "hero": "asymmetric split screen with large calligraphic title left and auto-crossfading pool and resort photography right",
+  "sections": ["split hero", "interactive seven-bungalow picture ledger", "spa treatment triptych", "yoga panoramic editorial split", "diving course split", "six-tile asymmetric activities grid", "compact season and transfer price board", "contact booking close with short footer"],
+  "motifs": ["muted gold seed dots derived from the logo stars", "thin double wave lines derived from the logo underline"],
+  "components": ["HeroCrossfade", "RoomLedger", "ActivityGrid", "PriceBoard", "FooterHeight"],
+  "header": "sticky warm-white header, original logo left, compact German navigation right",
+  "footer": "single compact deep-teal band with original logo, legal links and contact"
+}
